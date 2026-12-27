@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello Interview Study Library</title>
+  <style>
+    :root { color-scheme: dark; --bg:#09111f; --panel:#111d2e; --text:#eef4ff; --muted:#aebbd0; --accent:#67e8f9; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:Inter,system-ui,-apple-system,sans-serif; background:radial-gradient(circle at top,#17304f 0,var(--bg) 55%); color:var(--text); }
+    main { width:min(980px,calc(100% - 32px)); margin:auto; padding:72px 0 48px; }
+    h1 { margin:0 0 12px; font-size:clamp(36px,7vw,68px); letter-spacing:-.04em; }
+    p { color:var(--muted); font-size:18px; line-height:1.6; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin-top:36px; }
+    a.card { min-height:190px; padding:24px; border:1px solid #263c58; border-radius:18px; background:linear-gradient(145deg,var(--panel),#0b1524); color:inherit; text-decoration:none; transition:.18s ease; }
+    a.card:hover { transform:translateY(-4px); border-color:var(--accent); box-shadow:0 18px 40px #0006; }
+    .label { color:var(--accent); font-size:13px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    h2 { margin:20px 0 8px; font-size:24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Study Library</h1>
+    <p>Browse the centralized interview preparation lessons for coding, system design, and low-level design.</p>
+    <div class="grid">
+      <a class="card" href="all-Centralized/Code%20HTML%20(1)/Code%20HTML/index.html">
+        <span class="label">Coding</span>
+        <h2>Data Structures &amp; Algorithms</h2>
+        <p>Patterns, problems, explanations, and solutions.</p>
+      </a>
+      <a class="card" href="all-Centralized/System%20design%20HTML%20(1)/System%20design%20HTML/index.html">
+        <span class="label">Architecture</span>
+        <h2>System Design</h2>
+        <p>Scalable systems, distributed services, and trade-offs.</p>
+      </a>
+      <a class="card" href="all-Centralized/LLD%20HTML%20(1)/LLD%20HTML/index.html">
+        <span class="label">Software Design</span>
+        <h2>Low-Level Design</h2>
+        <p>Object-oriented design, patterns, and implementations.</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
